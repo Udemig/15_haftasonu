@@ -1,0 +1,71 @@
+/* CSS TEST */
+/* body{
+    background-color: red;
+} */
+
+
+
+.kitap-resim{
+    width: 100px;
+    height: 150px;
+
+    /* marginde 2 değer girersek birincisi yukarı-aşağı, ikincisi sağ-solu kontrol eder. */
+    margin: 0 auto;
+
+    margin-bottom: 40px;
+
+}
+
+
+/* --------------------- DISPLAY (Görünüm) */
+
+/* CSS'te görünüm özelliği varsayılan olarak iki çeşittir:
+
+    1) block => bir element bulunduğu satırın tamamını kaplıyor ise bir block elementtir.
+
+    2) inline => bir element diğer inline elementlerle yan yana geliyorsa inline elementtir.
+
+    * Bunların haricinde birkaç görünüm özelliği daha vardır.
+
+    3) flex => bir elemente, alabildiğin bütün alanı al VE içindeki elementleri yan yana (veya alt alta) hizala anlamına gelir. 
+
+    ? İçerideki elementler normalde yan yana gelmek istemeyen block elementler olsa dahi kapsayıcıda display: flex varsa mutlaka yan yana gelirler.
+
+*/
+
+.h1-container{
+    background-color: aquamarine;
+    display: flex;
+}
+
+.kitap-kartı{
+    /* * Border => elemanın etrafına çerçeve çeker, üç değer alır, renk, kalınlık ve tür */
+
+    border: black 2px solid;
+
+    display: flex;
+
+    /* display: flex kullandıktan sonra flex-direction özelliğiyle elementlerin yan yana mı (satır) yoksa alt alta (sütun) şeklinde mi hizalanacağını belirleyebiliriz.*/
+
+    flex-direction: column; /* varsayılan "row" satır anlamına gelir yani elementleri soldan sağa hizalar */
+    
+    padding: 10px;
+    background-color: rgb(226, 226, 226);
+    border-radius: 10px;
+
+    text-align: center;
+}
+
+.katalog{
+    display: flex;
+    background-color: burlywood;
+    padding: 20px;
+
+    /* flex yapısındaki hizalanmış elemanların arasına boşluk koymak için "gap" özelliğini kullanırız. */
+
+    gap: 20px;
+
+    /* ! Ama bu özellik sadece flex yapısı için geçerlidir(display flex kullanmadan bunu kullanırsanız hiçbir etkisi olmaz) */
+
+
+}

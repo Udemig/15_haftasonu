@@ -1,0 +1,186 @@
+
+*{
+    /* merhabalar */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* padding ve margin değerlerim ne olursa olsun, sana verdiğim width ve height değerlerini AŞMA */
+}
+
+body{
+    font-family: sans-serif;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: beige;
+    padding: 9px 15px;
+}
+
+header nav{
+    display: flex;
+    gap: 10px;
+}
+
+header nav a{
+    color: black;
+    text-decoration: none;
+}
+
+
+.wrapper{
+    display: flex;
+    margin-bottom: 20px;
+    /* flex-wrap: wrap; */
+    row-gap: 20px;
+}
+
+/* ^ FLEXBOX YAPISINDA ELEMENT KOMUTLARI */
+
+.box{
+    background-color: red;
+    text-align: center;
+}
+
+.box-1{
+    /* flex: komutu elementin bulunduğu flex içerisinde kaç dilimlik bir alan alacağını belirler */
+    background-color: blue;
+    flex: 1; /* 1 dilimlik alan al => boş alanın %33.3'ünü alıyor*/
+}
+
+.box-2{
+    background-color: yellow;
+    flex: 1; /* 2 dilimlik alan al => boş alanın %66.6'sını alıyor */
+}
+
+.box-3{
+    background-color: green;
+    flex: 1;
+}
+
+.box-4{
+    background-color: orange;
+    flex: 1;
+}
+
+.box-5{
+    flex: 1;
+}
+
+
+
+/* ^ flex-basis mantığı */
+
+/* Manuel olarak her bir elementin alacağı boşluğu yüzde veya piksel cinsinden belirtebiliyoruz. */
+
+
+.box-6{
+    flex-basis: 30%;
+    margin: auto;
+}
+
+.box-7{
+    flex-basis: 30%;
+    margin: auto;
+}
+
+.box-8{
+    flex-basis: 30%;
+    margin: auto;
+}
+
+
+
+
+/* ^ flex-grow mantığı */
+
+/* ekstra açılan boş alandan kim hangi oranda faydalancak bunu belirliyoruz */
+
+.fg-1{
+    flex-basis: 100px;
+    flex-grow: 1; /* sen ekstra açılan her 5 px'den 1px genişlik alacaksın */
+}
+
+.fg-2{
+    flex-basis: 100px;
+    flex-grow: 4; /* sen ise ekstra açılan her 5px'den 4px genişlik alacaksın. */
+    background-color: yellow;
+}
+
+
+/* ^ flex-shrink mantığı */
+
+/* daralan ve azalan alandan kim ne kadar fedakârlık edecek buna karar veririz. */
+
+.fs-1{
+    flex-basis: 200px;
+    flex-shrink: 1; /* daralma gerçekleştiğinde sen ise sadece 1 paydalık fedâkarlık edeceksin. */
+}
+
+.fs-2{
+    flex-basis: 200px;
+    flex-shrink: 4; /* daralma gerektiğinde(ekran küçüldüğünde) sen 4 paydalık genişliğinden fedakârlık edeceksin */
+    background-color: rgb(60, 255, 0);
+}
+
+.fsg-1{
+    flex-basis: 150px;
+    flex-grow: 1;
+    flex-shrink: 2;
+}
+
+.fsg-2{
+    flex-basis: 150px;
+    flex-grow: 2;
+    flex-shrink: 1;
+    background-color: palegoldenrod;
+}
+
+.fsg-3{
+    flex-basis: 150px;
+    flex-grow: 3;
+    flex-shrink: 3;
+}
+
+
+/* butonlar */
+
+.buttons button{
+    padding: 10px;
+    border-radius: 10px;
+    border: 0.7px solid gray;
+    transition: all .1s;
+}
+
+.buttons button:active{
+    background-color: rgb(0, 217, 255);
+    scale: 0.95;
+}
+
+.buttons-wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 30px 0;
+    gap: 30px;
+}
+
+.buttons{
+    display: flex;
+    gap: 20px;
+}
+
+
+
+.terms{
+    margin: auto;
+    width: max-content;
+    padding: 15px;
+}
+.terms:has(input:checked){
+    color: rgb(24, 179, 24);
+}

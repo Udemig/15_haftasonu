@@ -1,0 +1,23 @@
+@import 'variables';
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: $primary-color;
+}
+
+
+// SCSS'te modül import ederken style.scss'in en sonuna yazarız ki CSS resetleme gibi önemli ve başta çalışması gereken kodlar ilk önce çalışsın, import ettiğimiz kodlar daha sonra çalışsın
+
+// SCSS modülü import ederken baştaki alt çizgi ve dosyanın uzantısı yazılmaz
+@import 'header';
+@import 'main';
+

@@ -1,0 +1,21 @@
+main {
+    display: flex;
+    flex-wrap: wrap;
+
+    .box {
+        margin-top: 20px;
+    }
+
+
+    // for loop (SCSS döngüleri)
+    @for $i from 1 through 10 {
+        .box-#{ $i } {
+            background-color: rgb(25 * $i, 25 * $i, 25 * $i);
+            width: 5px * $i;
+            height: 5px * $i;
+            transform: rotate(5deg * $i);
+            border-radius: $i * 2px;
+        }
+    }
+
+}

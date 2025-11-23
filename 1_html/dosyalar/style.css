@@ -1,0 +1,51 @@
+/* CSS tarafında kodumuzu yazarken önce seçici(selector) kullanırız. Ardından süslü parantezler içerisinde vereceğimiz kuralları yazarız. */
+
+/* * 1) Etiket ismi ile seçim */
+
+body{
+    background-color: rgb(255, 255, 255);
+}
+
+
+/* a{
+    color: green;
+    font-size: 30px;
+} */
+
+/* ! Etiket ismi ile seçimin dezavantajı aynı isme sahip bütün etiketler belirlenen kurallardan etkilenir.
+
+Örn. Bütün a etiketleri yukarıdaki gibi kalırsa yeşil ve 30px olur.
+*/
+
+
+/* * 2) Class ismi ile seçim */
+
+/* HTML'in class özelliğini kullanarak elementlerimize birer "etiket" koyabiliriz ve bazı stillendirmelerin sadece o etikete sahip elementleri etkilemesini sağlayabiliriz. */
+
+/* CSS'te Class ile seçim yapmak için . (nokta) işaretini kullanıp ardından classın ismini veririz. */
+
+/* Class yöntemi ile seçim en yaygın yöntemdir çünkü classı birden fazla elemana verirsek hepsi aynı stilden etkilenir, sadece tek bir elemana verirsek o etkilenir. */
+
+.satış{
+    color: yellow;
+    background-color: aqua;
+}
+
+.google{
+    color: brown;
+    background-color: bisque;
+}
+
+
+/* * 3) ID ile seçim */
+
+/* ID verisi HTML'de eşsiz olmak zorundadır. Dolayısıyla ID, HTML'de sadece bir elemanı çekmek için kullanılır. */
+
+/* ID ile seçim operatörü # (hashtag)'dir */
+
+#birinci-link{
+    color: greenyellow;
+}
+
+/* ^ HTML ve CSS her zaman soldan sağa ve yukarıdan aşağıya okuma yapar. Bu sebepten daha alta yazdığımız kurallar daha güncel olduğundan üsttekileri ezer. */
+

@@ -1,0 +1,278 @@
+/* CSS TEST */
+/* body{
+    background-color: red;
+} */
+
+/* bütün projelerde kullanacağız */
+/* ^ CSS RESET => css sıfırlama */
+/* css'te varsayılan olarak gelen belli başlı padding ve margin değerleri mevcuttur, bu değerler bizim istediğimiz şeyler değildir o sebepten css kodunu yazmadan önce bu margin ve paddingi sıfırlarız. */
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body{
+    background-color: rgb(215, 192, 164);
+}
+
+.kart{
+    font-size: 20px;
+    /* * border üç değer alır: */
+    border: 2px rgb(33, 33, 33) groove;
+
+    /* ^ border türleri:
+        solid => düz çizgi
+        double => çift çizgi
+        dotted => nokta nokta
+        dashed => kesikli çizgi
+        groove => fotoğraf çerçevesi gibi
+        none => hiç çerçeve koymaz
+    */
+
+    /* * padding => elementin çerçevesi ile içeriği arasındaki boşluk */
+    /* padding: 20px; */
+
+    /* ^ padding verirken belli başlı seçeneklerimiz mevcuttur */
+
+    /* Yukarıdan başlayıp sırasıyla sağ, aşağı ve sol şeklinde ilerler. */
+    /* padding: 50px 0 100px 30px; */
+
+
+    /* ? Ayrıca sadece tek bir yöne padding vermek istiyorsak padding yazıp tire koyup yön belirterek sadece o taraftan iç boşluk verebiliriz. */
+
+    /* padding-bottom: 100px; */
+    /* padding-top: 50px; */
+    /* padding-left: 70px; */
+    /* padding-right: 30px; */
+
+    /* padding: 50px 30px 100px 70px; */
+
+    /* * DIŞ BOŞLUK (margin) */
+    /* ^ elementin çerçevesi ile diğer elementler arasında kalan dış boşluğa denir. */
+
+    /* ? Padding için geçerli bütün kurallar margin için de geçerlidir. */
+
+    margin: 50px 150px 30px 70px;
+
+
+    /* padding yada margine eğer 2 değer verirsek birincisi yukarı-aşağı ikincisi ise sağ-solu kontrol eder. */
+
+    margin: 150px 10px;
+
+
+
+}
+
+.kart2{
+    border: 2px dashed red;
+
+    /* divler varsayılan olarak block yapıda gelir. */
+
+    /* block ve genişliği belli elementler margin: auto kullanılarak kendi satırlarında ortalanabilirler. */
+
+
+    /* * width => genişlik anlamına gelir */
+
+    /* ^ min-content değeri içeriğin minimum ne kadar alana sığabiliyorsa o kadar al anlamına gelir. */
+
+    /* ^ max-content değeri içeriğin rahat sığmak için ne kadar alana ihtiyaç duyuyorsa o kadar al (tek satıra sığmak için daha fazla alan lazımsa alabilirim) */
+
+    width: max-content;
+
+    margin: 0 auto; /* */
+
+}
+
+
+.kart3{
+    background-color: red;
+    border: 3px solid rgb(149, 41, 203);
+
+    margin-top: 30px;
+}
+
+.blok{
+    /* * DISPLAY => Görünüm anlamına gelir, elementin hangi tarzda ekrana basılacağına karar verir.
+
+    Örn. inline, block, flex */
+
+    border: 2px solid white;
+    color: aliceblue;
+    margin: 10px;
+
+    /* ! block elementler kendi bulundukları satırı tamamen kaplar ve diğer elementlere yer tanımazlar. */
+    /* ? inline elementler bulundukları satırda ihtiyaçları kadar yer alırlar ve diğer elementlerle yan yana gelebilirler. */
+
+    /* display özelliği ile block olan elementi farklı bir tarzda ekrana basabiliriz */
+
+    display: inline;
+}
+
+
+/* -------------------------- */
+
+/* * FLEX(BOX) YAPISI */
+
+/* Flex yapısı elemente iki emirde bulunur:
+
+    ^ 1) Alabildiğin bütün alanı al.
+    ^ 2) İçindeki elemanları yan yana (veya alt alta) hizala
+
+    ! Flex yapısı içerideki elemanların display özelliklerini umursamaz ve kendi isteğine göre hizalar.
+*/
+
+.kart4{
+    background-color: goldenrod;
+    padding: 20px;
+
+    margin-top: 20px;
+
+    display: flex;
+    /* içindeki elementlerin türünü ayırt etmeden yan yana hizalar */
+}
+
+.el{
+    color: white;
+    background-color: purple;
+    height: min-content; /* alabildiğin mümkün olduğunca az yüksekliği al */
+    width: min-content; /* alabildiğin mümkün olduğunca az genişliği al */
+    padding: 5px;
+}
+
+
+.kart5{
+    display: flex;
+    background-color: cadetblue;
+    margin-top: 30px;
+    padding: 20px;
+    height: 400px;
+
+    /* ^ FLEX ÖZELLİKLERİ */
+    /* ! Bu özellikleri display:flex yapmadan kullanamazsınız, hiçbir etkisi olmaz. */
+
+    /* ^ justify-content => yatayda hizalama */
+    justify-content: center; /* center, left, right, start, end */
+
+    /* ^ align-items => dikeyde hizalama */
+    align-items: center;
+
+    /* ^ gap => flex yapısında elementler arası boşluğu ayarlar */
+    gap: 30px;
+}
+
+
+
+.kart6{
+    display: flex;
+    background-color: orangered;
+    margin-top: 20px;
+    padding: 20px 0;
+
+    /* Boşluk kullanarak hizalama */
+    justify-content: space-between;
+}
+
+.kart7{
+    display: flex;
+    background-color: rgb(26, 255, 0);
+    margin-top: 20px;
+    padding: 20px 0;
+
+    /* Boşluk kullanarak hizalama */
+    justify-content: space-around;
+}
+
+.kart8{
+    display: flex;
+    background-color: rgb(0, 128, 255);
+    margin-top: 20px;
+    padding: 20px 0;
+
+    /* Boşluk kullanarak hizalama */
+    justify-content: space-evenly;
+}
+
+.kart9{
+    display: flex;
+    background-color: chocolate;
+    padding: 20px;
+    height: 500px;
+
+    /* ^ flex-direction: row YA DA column girilebilir*/
+    flex-direction: column;
+
+    gap: 10px;
+
+    /* ! ÇOK ÖNEMLİ: flex-direction: column  kullandığımızda justify-content ve align-items kuralları görev değiştirir.*/
+
+    /* ^ bu durumda align-items YATAYDA, justify-content DİKEYDE hizalar */
+
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+.kart10{
+    display: flex;
+
+    /* ^ içeriğe sığmayan kısımları kaydırılabilir çubuk oluşturarak gösterir*/
+    overflow: scroll; 
+
+
+    background-color: rgb(126, 199, 236);
+    padding: 20px;
+    gap: 20px;
+}
+
+
+
+.kart11{
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+    background-color: rgb(164, 183, 38);
+
+    /* flex-wrap özelliği satır kaydırma anlamına gelir, flexe sığmayan elementlerin sonraki satırlara kaymasını sağlar. */
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+
+
+
+
+
+.navigasyon{
+    background-color: rgb(57, 57, 57);
+    color: white;
+    padding: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+}
+
+.linkler{
+    color: white;
+    /* display: flex veriyoruz ki gap kullanabilelim. */
+    display: flex;
+    gap: 20px;
+}
+
+.linkler a{
+    color: white;
+    text-decoration: none;
+}

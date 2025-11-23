@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- head etiketi sitemizin arkaplan bilgisini içerir, karakter seti, sitenin başlığı, başlangıç genişliği vs. bütün veriler head etiketinin içinde tutulur. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML GİRİŞ</title>
+    <!-- ! <link> elementi web sitesinde tıklayıp bizi başka sayfalara götüren element DEĞİLDİR. Link elementi başka DOSYALAR İLE bağlantı kurar.-->
+    <link rel="stylesheet" href="./dosyalar/style.css">
+
+    <!-- başka sayfalara yönlendiren elemente <a> denir -->
+</head>
+<body>
+    <!-- * YORUM SATIRI -->
+     <!-- Yazılımcıların gelecekte kendilerine, iş arkadaşlarına veya öğrencilere bırakmak istedikleri notlar
+      
+     veya yazılımın çalışma şeklini açıklamak için bir rehber olarak kullanılan ve kodun çalışmasına hiçbir etkisi olmayan yazı türü
+     -->
+
+     <!-- 
+     ? Yorum satırı yapmanın kısayolu Windows için: CTRL + K + C
+     ? Mac için ise: Command + K + C 
+     -->
+
+
+     <!-- * Kodlarımızı <body> etiketinin içine yazarız çünkü bu kısım HTML'in kullanıcı tarafından görülebilen kısmıdır.-->
+
+
+    <!-- 1) Düz Element  => Bir açılış ve kapanış etiketi bulunan ve dolayısıyla çocuk elementlere sahip olabilen elemente düz element denir.-->
+
+    <!-- ? ÖRN: body, head, html, p, h1-h6, title, a  -->
+
+    <!-- 2) Kendi Kendini Kapatan Element (Self-enclosing)
+    =>  Açılış etiketi olan ve aynı zamanda kendi kendini kapatan elemente denir. Bu elementin kapanış etiketi olmadığından çocuğu da olmaz, bu elementin kendisi kendini temsil eder. 
+    -->
+
+    <!-- ? ÖRN: <img/>, <link/>, <br/>, <hr/>, <input/>, <audio>, <video/> -->
+
+    <img/>
+
+    <br/>
+
+    <!-- * HTML Element Attribute(Element Özellikleri) -->
+
+    <!-- HTML'de neredeyse her elementin attribute dediğimiz, çalışma şeklini belirten ek özellikleri vardır.
+    
+    ^ Attributelar, açılış etiketinde elementin isminden sonra boşluk konarak sırayla yazılır.
+    -->
+
+
+    <a 
+        href="https://www.google.com" 
+        target="_blank"
+        class="google"
+        id="birinci-link"
+        >
+        Google'a Giden Link
+    </a>
+
+    <a class="google" id="ikinci-link">Twitter'a giden link</a>
+
+    <img 
+    src="https://blog.obilet.com/wp-content/uploads/2023/07/0anagorsel-1-scaled.jpeg" 
+    alt="Manzara Resmi" 
+    width="300" 
+    height="300" 
+    >
+
+    <br/>
+
+
+    <a href="./extra.html" class="satış">Extra HTML Linki</a>
+
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5-CSS3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- * Html5 Nedir? 
+     
+        HTML5 HTML'in en güncel sürümüdür. Genellikle daha performanslı ve kullanıcı dostu web siteleri oluşturmak için kullanılır. HTML5 ile video, audio, table, form gibi yapılar gelir. Aynı zamanda semantik etiketler dediğimiz manalı etiketler ile web sitemizin SEO(search engine optimization) kurallarına göre yazılmasını sağlar. HTML5 ile yazılan web siteleri önceki sürümlere kıyasla mobil cihazlarla da uyumlu biçimde çalışır.
+    -->
+
+    <!-- ^ HTML Semantik(Anlamlı) Etiketler -->
+
+    <!-- HTML5 ile gelen semantik etiketler sayesinde hem daha temiz kod yazarız hem de web standartlarına uygun web siteler elde ederiz ve sitemiz arama motorlarında daha yüksek puana sahip olur.-->
+
+    <!-- header, nav, main, aside, section, article, footer, figure -->
+
+    <!-- 
+
+    header: Web sayfasının genellikle en üst kısmını(başlık) ifade eden etikettir.
+    
+    nav: navigation'ın kısaltmasıdır ve web sayfalarındaki yönlendirme etiketlerini barındıran elementtir.
+
+    main: Web sayfasının ana içerik kısmını ifade etmek için kullanılır.
+
+    aside: Web sayfasında ana içerikten bağımsız yan içerikleri oluştururken kullanılır.
+
+    section: Web sayfası içerisinde birbirinden bağımsız kesitler elde etmek için kullanılır.
+
+    article: Genellikle makale kısımlarını oluşturmak için kullanılır.
+
+    footer: Sayfanın en alt kısmını (genelde iletişim bilgisi vs. içeren) oluşturmak için kullanılır.
+
+    figure: Yazıya sahip görsel içerik oluşturmak için genellikle kullanılır.
+
+    ? Bu etiketlerin h1, p, a fonksiyonel özellikleri yoktur. Sadece bunları kullandığımızda temiz kod yazmış oluyoruz. (Her kısma div demiyoruz) hem de SEO'dan ek puan alarak web sitenin daha meşhur olmasını sağlıyoruz.
+    
+    -->
+
+
+    <header>
+        <div class="logo">
+            <img src="https://udemig.com/assets/images/Udemig.png" alt="" width="70">
+        </div>
+
+        <nav>
+            <a href="#">Anasayfa</a>
+            <a href="#">Hakkımızda</a>
+            <a href="#">İletişim</a>
+            <a href="#">Ürünler</a>
+        </nav>
+    </header>
+
+    <div class="wrapper">
+        <div class="box box-1">Kutu</div>
+        <div class="box box-2">Kutu</div>
+        <div class="box box-3">Kutu</div>
+        <div class="box box-4">Kutu</div>
+        <div class="box box-5">Kutu</div>
+    </div>
+
+    <div class="wrapper">
+        <div class="box box-6">Kutu</div>
+        <div class="box box-7">Kutu</div>
+        <div class="box box-8">Kutu</div>
+        <!-- <div class="box box-9">Kutu</div>
+        <div class="box box-10">Kutu</div> -->
+    </div>
+
+    <h1>3'e 3</h1>
+    <div class="wrapper">
+        <div class="box box-6">Kutu</div>
+        <div class="box box-7">Kutu</div>
+        <div class="box box-8">Kutu</div>
+        <div class="box box-8">Kutu</div>
+        <div class="box box-8">Kutu</div>
+        <div class="box box-8">Kutu</div>
+        <div class="box box-8">Kutu</div>
+        <div class="box box-8">Kutu</div>
+        <div class="box box-8">Kutu</div>
+    </div>
+
+
+    <h1>flex-grow</h1>
+    <div class="wrapper">
+        <div class="box fg-1">Kutu</div>
+        <div class="box fg-2">Kutu</div>
+        <div class="box fg-3">Kutu</div>
+    </div>
+
+    <h1>flex-shrink</h1>
+    <div class="wrapper">
+        <div class="box fs-1">Kutu</div>
+        <div class="box fs-2">Kutu</div>
+        <div class="box fs-3">Kutu</div>
+    </div>
+    <!-- flexbox uzunlama kod yapısı -->
+
+    <h1>flex-basis-shrink-grow</h1>
+    <div class="wrapper">
+        <div class="box fsg-1">Kutu1</div>
+        <div class="box fsg-2">Kutu2</div>
+        <div class="box fsg-3">Kutu3</div>
+    </div>
+
+    <!-- deneme elementler -->
+
+    <h1>Merhaba Dünya!</h1>
+
+    <div class="buttons-wrapper">
+        Yapmak istediğiniz işlemi seçiniz
+        <div class="buttons">
+            <button class="b-1">
+                Diş Randevusu
+            </button>
+            <button class="b-2">
+                Genel Hekimlik
+            </button>
+            <button class="b-3">
+                Checkup
+            </button>
+        </div>
+    </div>
+
+    <section class="terms">
+        <label for="terms">Şartlar ve Koşulları Kabul Ediyorum</label>
+        <input type="checkbox" value="terms" id="terms">
+    </section>
+</body>
+
+</html>

@@ -1,0 +1,345 @@
+/* css TEST */
+/* body{
+    background-color: red;
+} */
+
+/* CSS RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    /* elemente içindeki çocukları yan yana diz anlamında komut verir */
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    background: linear-gradient(to top left,
+            rgb(21, 40, 205),
+            rgb(29, 135, 222));
+
+    padding: 10px 20px;
+    color: white;
+    text-transform: uppercase;
+
+    /* ANİMASYON GEÇİŞİ - css değişikliklerinin ne kadar sürede gerçekleşeceğini belirler */
+
+    transition: all 0.3s;
+
+    animation: header-slide 1s forwards ease-in-out;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+
+header nav {
+    display: flex;
+    gap: 10px;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    transition: color .3s;
+}
+
+/* ^ CSS SÖZDESINIFLARI (Pseudo-class) */
+
+/* kendi başlarına element değildirler fakat elimizdeki elementlerin farklı hâllerini yönetmeyi ve belli başlı elementleri seçebilmemizi sağlar. */
+
+/* ^ Sözdesınıflar genellikle elementin seçicisinin sonuna : işareti konarak incelenir */
+
+/* ----------------------------------------------- */
+
+/* * HOVER */
+
+/* elementin üstüne fareyle gelindiğinde tetiklenen CSS özelliklerini belirler  */
+
+header nav a:hover {
+    color: red;
+}
+
+header:hover {
+    background: linear-gradient(to bottom right,
+            rgb(21, 40, 205),
+            rgb(29, 135, 222));
+}
+
+/* -------------------------------------- */
+
+
+/* * VISITED */
+
+/* 
+    a etiketleri eğer kullanıcı tarafından tıklanıp ziyaret edilmişlerse farklı bir renkte gösteren sözdesınıf
+*/
+
+.google-link:visited {
+    color: crimson;
+}
+
+.twitter-link {
+    color: black;
+}
+
+.twitter-link:visited {
+    color: crimson;
+}
+
+
+/* * FOCUS */
+
+/* 
+    Focus genellikle input gibi elementlere odaklandığımızda uygulanan sınıflardır.
+*/
+
+.isim-input {
+    display: block;
+    margin: 20px 10px;
+    padding: 3px 10px;
+    border-radius: 5px;
+}
+
+.isim-input:focus {
+    background-color: black;
+    color: white;
+    border: 2px solid rgb(255, 255, 255);
+    outline: 2px solid rgb(0, 0, 0);
+}
+
+.submit-btn {
+    padding: 5px 10px;
+    color: white;
+    background-color: rgb(12, 142, 223);
+    border-radius: 5px;
+    border: 1px solid gray;
+    outline: 1px solid black;
+    cursor: pointer;
+    transition: all .1s;
+}
+
+/* .submit-btn:focus{
+    background-color: red;
+} */
+
+/* --------------------------------------------- */
+
+/* * ACTIVE */
+
+/* 
+    Genellikle buton gibi bir elemente tıklanıldığına(focus değil) gerçekleşen, tıklama kalktığında kalkan özellikler
+*/
+
+.submit-btn:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.2);
+    box-shadow: 0 3px 10px black;
+}
+
+.submit-btn:active {
+    transform: scale(0.95);
+    background-color: blue;
+}
+
+/* ----------------------------------------- */
+
+
+/* * :first-child */
+
+/* 
+    seçilen kapsayıcının içerisindeki ilk elementi seçer
+
+    : (iki nokta) işaretinden önce seçilecek elemanın türü belirlenebilir.
+*/
+
+/* elementin türü fark etmeksizin ilk elementi yeşil yap */
+header nav :first-child {
+    color: green;
+}
+
+/* sadece ilk elementin türü a ise yeşil yapar. */
+/* ! eğer değilse hiçbir şey yapmaz. */
+/* header nav a:first-child{
+    color: green;
+} */
+
+
+/* ------------------------------------------------- */
+
+/* * :last-child */
+
+/* 
+    seçilen kapsayıcının içerisindeki son elementi seçer
+
+    : (iki nokta) işaretinden önce seçilecek elemanın türü belirlenebilir.
+*/
+
+header nav a:last-child {
+    color: yellow;
+}
+
+/* ----------------------------------------------- */
+
+/* * :nth-child */
+
+/* 
+    :nth-child(n) => baştan n. çocuğu seç anlamına gelir, yani parantez içine girdiğiniz sıradaki elementi seçer
+*/
+
+header nav :nth-child(2) {
+    color: chocolate;
+}
+
+/* --------------------------------------------- */
+
+/* * :nth-last-child */
+
+/* 
+    :nth-child(n) => sondan n. çocuğu seç anlamına gelir, yani parantez içine girdiğiniz sıradaki elementi sondan başlayıp seçer
+*/
+
+header nav :nth-last-child(2) {
+    color: crimson;
+}
+
+/* ------------------------------------------- */
+
+
+/* ^ ANIMATIONS */
+
+/* Hover veya focus tarzı sözdesınıflarla ve transition özelliğiyle basit animasyonlar yapılabilir. Fakat daha kompleks animasyonlar için @keyframes anahtar kelimesi ile animasyon oluşturmayı öğrenmek gerekir. */
+
+/* ? Top için yukarı aşağı zıplama animasyonunu oluşturuyoruz. */
+
+@keyframes bounce {
+    /* önce animasyonun başında ne olacak onu belirleriz */
+    0%{
+        transform: translateY(0) rotate(0deg);
+    }
+    50%{
+        transform: translateY(-50px) rotate(180deg);
+    }
+    100%{
+        transform: translateY(0) rotate(360deg);
+    }
+}
+
+
+.ball{
+    background-color: tomato;
+    width: 50px;
+    height: 50px;
+    /* border-radius: 100%; */
+    margin: 50px auto;
+
+    /* ^ animation anahtar kelimesi ile keyframes ile oluşturduğumuz animasyonu kullanırız. */
+
+    /* forwards => 1 kere tekrar et ve bitir */
+    /* infinite => sonsuza dek tekrar et */
+    animation: bounce 0.7s infinite ease-in-out;
+}
+
+/* ------------------ başka animasyonlar */
+
+@keyframes hover {
+
+    /* from{
+        background-color: green;
+    }
+    to{
+        background-color: red;
+    } */
+
+    0%{
+        background-color: green;
+    }
+    35%{
+        transform: scale(2);
+        background-color: red;
+        margin-left: 200px;
+        color: white;
+    }
+    70%{
+        transform: rotate(45deg);
+        background-color: black;
+    }
+    100%{
+        transform: rotate(0);
+        background-color: green;
+    }
+
+}
+
+
+
+.hover-anim{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+}
+
+.hover-anim:hover{
+    animation: hover 5s infinite;
+}
+
+/* ------------------------------------- */
+
+/* Yukarıdan aşağıya kayarak yerine yerleşen header sistemi */
+
+@keyframes header-slide {
+    0%{
+        transform: translateY(-100%);
+    }
+    100%{
+        transform: translateY(0);
+    }
+}
+
+
+
+
+/* soldan sağa kayarak gelen yazı */
+
+@keyframes text-slide {
+    0%{
+        /* kendisi kadar sola ötelenmiş hali */
+        transform: translateX(-100%) scale(0);
+        opacity: 0;
+    }
+    30%{
+        opacity: 0;
+    }
+    100%{
+        /* normalde olması gereken yer */
+        transform: translateX(0) scale(1);
+        opacity: 1;
+    }
+}
+
+.kayan-yazi{
+    animation: text-slide 1s forwards;
+    background-color: red;
+}
+
+.kayan-resim{
+    animation: text-slide 1s forwards;
+}
+
+form{
+    animation: text-slide 1s forwards;
+}

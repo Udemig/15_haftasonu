@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: rgb(23, 23, 23);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: blue;
+  border-bottom: 10px solid black;
+}
+header .logo {
+  width: 50px;
+  height: 50px;
+}
+header .logo img {
+  width: 100%;
+  height: 100%;
+}
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 5px;
+}
+header nav ul li:nth-last-child(2) a {
+  color: orange;
+}
+header nav ul li a {
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+header nav ul li a:hover {
+  color: red;
+}
+header nav ul button {
+  background-color: white;
+  padding: 5px;
+  color: black;
+  border-radius: 5px;
+  border: 2px solid black;
+}
+header nav ul button:active {
+  border: 2px solid red;
+  color: red;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+}
+main .box {
+  margin-top: 20px;
+}
+main .box-1 {
+  background-color: rgb(25, 25, 25);
+  width: 5px;
+  height: 5px;
+  transform: rotate(5deg);
+  border-radius: 2px;
+}
+main .box-2 {
+  background-color: rgb(50, 50, 50);
+  width: 10px;
+  height: 10px;
+  transform: rotate(10deg);
+  border-radius: 4px;
+}
+main .box-3 {
+  background-color: rgb(75, 75, 75);
+  width: 15px;
+  height: 15px;
+  transform: rotate(15deg);
+  border-radius: 6px;
+}
+main .box-4 {
+  background-color: rgb(100, 100, 100);
+  width: 20px;
+  height: 20px;
+  transform: rotate(20deg);
+  border-radius: 8px;
+}
+main .box-5 {
+  background-color: rgb(125, 125, 125);
+  width: 25px;
+  height: 25px;
+  transform: rotate(25deg);
+  border-radius: 10px;
+}
+main .box-6 {
+  background-color: rgb(150, 150, 150);
+  width: 30px;
+  height: 30px;
+  transform: rotate(30deg);
+  border-radius: 12px;
+}
+main .box-7 {
+  background-color: rgb(175, 175, 175);
+  width: 35px;
+  height: 35px;
+  transform: rotate(35deg);
+  border-radius: 14px;
+}
+main .box-8 {
+  background-color: rgb(200, 200, 200);
+  width: 40px;
+  height: 40px;
+  transform: rotate(40deg);
+  border-radius: 16px;
+}
+main .box-9 {
+  background-color: rgb(225, 225, 225);
+  width: 45px;
+  height: 45px;
+  transform: rotate(45deg);
+  border-radius: 18px;
+}
+main .box-10 {
+  background-color: rgb(250, 250, 250);
+  width: 50px;
+  height: 50px;
+  transform: rotate(50deg);
+  border-radius: 20px;
+}/*# sourceMappingURL=style.css.map */

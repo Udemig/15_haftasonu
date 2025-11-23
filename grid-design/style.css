@@ -1,0 +1,96 @@
+/* body{
+    background-color: red;
+} */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.flex {
+    width: 300px;
+    background-color: red;
+
+    display: flex;
+    /* satır odaklı bir yapıdır, */
+    flex-wrap: wrap;
+    /* taşan satırları alta al diyerek tablo benzeri bir yapı gözükebilir fakat bu yapı tam anlamıyla tablo gibi yönetilemez. */
+}
+
+.box {
+    width: 50px;
+    height: 50px;
+
+    background-color: yellow;
+    margin: 5px;
+
+    /* * normal şartlarda elementin genişliği eğer flexte yeterli yer varsa kullanıcının belirlediği genişlik olur. */
+
+    /* flex içindeki elementin alan azaldığında ne kadar küçüleceğini yönetir. */
+
+    flex-shrink: 0;
+    /* ! yer olup olmaması önemli değil, bu element asla küçülmeyecek */
+}
+
+
+/* ^ CSS IZGARA YAPISI */
+
+.grid {
+    background-color: black;
+    display: grid;
+    margin: 30px 0;
+}
+
+.grid-1 {
+    /* ^ şu özellikler sadece display: grid kullandıktan sonra kullanılabilir. */
+    grid-template-columns: 60px 60px 60px;
+
+    column-gap: 10px;
+}
+
+.grid-2{
+    /* ^ örneğin 10 tane sütun olsun istiyoruz, 10 kere aynı komutu yazmak yerine, repeat özelliğini kullanabiliriz. */
+
+    grid-template-columns: repeat(10, 60px);
+}
+
+.grid-3{
+    /* ^ fr => fraction birimiyle gridimizi eşit alanlara bölüp bu alanları sütunlar/satırlar arasında paylaşabiliriz.*/
+
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: repeat(5, 100px);
+
+
+    /* justify-content: ; FLEX İÇERİSİNDE YATAY ORTALAR */
+    /* justify-items: center; GRİD YAPISI İÇERİSİNDE YATAY ORTALAR (SÜTUN İÇİNDE ORTALAMA) */
+
+    /* align-items:  HEM FLEXTE HEM GRİDDE ÇALIŞIR*/
+
+    /* align-items: center; */
+
+    /* ^ Grid kullanıyorsak ve hem justify-items hem de align-items yapacaksak place-items kısayolunu kullanabiliriz. */
+    place-items: center;
+}
+
+
+/* element genişliği aynı olmayan gridleri inceleyelim */
+
+.box-2{
+    height: 50px;
+    background-color: blueviolet;
+    margin: 5px;
+}
+
+.grid-4{
+    background-color: rgb(20, 205, 208);
+
+    grid-template-columns: 1fr 200px 1fr;
+}
+
+/* ------------ SATIR KONTROLÜ */
+
+.grid-5{
+    /* satır kontrolü */
+    grid-template-rows: 80px 80px ;
+}
